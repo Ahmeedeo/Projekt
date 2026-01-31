@@ -1,0 +1,19 @@
+# Node / React / Expo
+**/node_modules/
+**/.expo/
+
+# Builds
+**/dist/
+**/build/
+
+# Miljöfiler
+**/.env
+
+# OS / IDE
+**/.DS_Store
+**/Thumbs.db
+**/.vscode/
+
+# .NET
+**/bin/
+**/obj/
