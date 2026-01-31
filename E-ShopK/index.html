@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mormor Bageri - Din Online Butik</title>
+  <link rel="stylesheet" href="Suppliers/style.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1>Mormor Bageri</h1>
+    <nav>
+      <button id="menu-products">Produkter</button>
+      <button id="menu-customers">Kunder</button>
+      <button id="menu-suppliers">Leverantörer</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="products-section" style="display: none;">
+      <h2>Produkter</h2>
+      <ul id="products-list"></ul>
+      <form id="add-product-form">
+        <input type="text" id="product-name" placeholder="Produktnamn" required />
+        <input type="number" id="product-price" placeholder="Pris" required />
+        <button type="submit">Lägg till produkt</button>
+      </form>
+    </section>
+
+    <section id="customers-section" style="display: none;">
+      <h2>Kunder</h2>
+      <ul id="customers-list"></ul>
+    </section>
+
+    <section id="suppliers-section" style="display: none;">
+      <h2>Leverantörer</h2>
+      <ul id="suppliers-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mormor Bageri. Alla rättigheter förbehållna.</p>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

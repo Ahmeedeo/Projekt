@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MovieFlix - Explore the most popular TV shows. Find your next binge-watch!" />
+    <link rel="stylesheet" href="./shows.css" />
+    <script
+      src="https://kit.fontawesome.com/55174c58a9.js"
+      crossorigin="anonymous"></script>
+    <script type="module" src="./shows.js"></script>
+    <title>MovieFlix | Serier</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo"><a href="../../index.html">MovieFlix</a></div>
+        <nav>
+          <ul>
+            <li>
+              <a href="../movies/movies.html">Filmer</a>
+            </li>
+            <li>
+              <a class="active" href="./shows.html">TV</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="app-root" class="container">
+        <form id="searchForm" method="post" aria-label="Search TV shows">
+          <div class="search">
+            <label for="searchInput" class="visually-hidden">Sök efter TV-serier</label>
+            <input
+              type="text"
+              name="searchInput"
+              id="searchInput"
+              placeholder="Sök..."
+              aria-describedby="searchHint"
+            />
+            <i class="fa-regular fa-magnifying-glass" aria-hidden="true"></i>
+            <small id="searchHint">Ange en TV-serie för att söka.</small>
+          </div>
+        </form>
+
+        <h2>Populära TV serier</h2>
+
+        <section class="pagination">
+          <div>
+            <span class="pagination-btn" id="gotoFirst" aria-label="Gå till första sidan">
+              <i class="fa-solid fa-backward"></i>
+            </span>
+            <span class="pagination-btn" id="gotoPrevious" aria-label="Gå till föregående sida">
+              <i class="fa-solid fa-caret-left"></i>
+            </span>
+            <span>Sidan</span>
+            <span id="pageNo"></span>
+            <span>av</span>
+            <span id="pages"></span>
+            <span class="pagination-btn" id="gotoNext" aria-label="Gå till nästa sida">
+              <i class="fa-solid fa-caret-right"></i>
+            </span>
+            <span class="pagination-btn" id="gotoLast" aria-label="Gå till sista sidan">
+              <i class="fa-sharp fa-solid fa-forward"></i>
+            </span>
+          </div>
+        </section>
+
+        <div id="top-shows" class="grid">
+          <!-- TV-Shows here... -->
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

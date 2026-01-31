@@ -1,0 +1,24 @@
+<section>
+  <h2>Produkter</h2>
+  <table id="product-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Namn</th>
+        <th>Pris</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <form id="add-product-form">
+    <input type="text" id="product-name" placeholder="Produktnamn" required />
+    <button type="submit">Lägg till produkt</button>
+  </form>
+</section>
+
+<script type="module">
+  import { displayProducts, setupAddProductHandler } from './product.js';
+  displayProducts();
+  setupAddProductHandler();
+</script>

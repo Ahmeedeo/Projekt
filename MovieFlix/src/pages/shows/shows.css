@@ -1,0 +1,14 @@
+@import '../../assets/css/site.css';
+@import '../../assets/css/navigation.css';
+@import '../../assets/css/card.css';
+@import '../../assets/css/utilities.css';
+
+/* Card Styling */
+.card {
+  background: #f48f02;
+  transition: background 0.3s ease-in-out; /* Smidig övergång */
+}
+
+.card:hover {
+  background: #f7a83a;
+}

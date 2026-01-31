@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Adressering</title>
+    <style>
+        /* Addresserign via elemnt namn*/
+        body {
+            background-color: lightgray;
+        }
+
+        h1{
+            color: yellow;
+        }
+
+        article{
+            background-color: darkgreen;
+        }
+        /* id */
+        #main-content{
+            background-color: darkblue;
+            color: lightgray;
+        }
+        #main-page-title{
+            color: aliceblue;
+        }
+        /* Adressering via classnamn */
+        .page-title{
+            color: rebeccapurple;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Westcoast Cast</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aliquam illum perspiciatis cum voluptates adipisci repellendus?</p>
+    </header>
+    <main>
+        <article id="main-content">
+            <h id="page-title">Title 2</h2> 
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur harum aliquam necessitatibus ducimus corrupti, distinctio, magni inventore expedita error voluptas fugiat, doloribus corporis excepturi. Porro similique quae voluptatem laboriosam fuga.</p>
+        </article>
+        <article>
+            <h2 class="page-title"> Title 3</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda voluptatum modi, temporibus fugit voluptatem perferendis ipsam nisi esse nemo aut, fuga sapiente illum, quasi illo alias aspernatur? In, dolorem ipsum.</p>
+        </article>
+    </main>
+</body>
+</html>
